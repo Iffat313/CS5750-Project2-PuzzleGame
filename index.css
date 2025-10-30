@@ -1,0 +1,51 @@
+body{
+    background: #AAAAAA;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1{
+    text-align: center;
+    background-color: lightgreen;
+    border-radius: 30px;
+    border: 2px black solid;
+}
+
+/* class css selctor */
+.Tile1, .Tile2, .Tile3, .Tile4, .Tile5, .Tile6, .Tile7, .Tile8, .Tile9, .Tile10, .Tile11, .Tile12, .Tile13, .Tile14, .Tile15, .Tile16{
+    display: table-cell; /* This property & value will cause the element to behave and appear like a table cell <td> without using the <td> element. Thus, we can make a table like structure without using <table>*/
+    width: 90px; /* were translating the background picture for every tile in steps of 90 pixels, width/height should reflect this */
+    height: 90px;
+    border: 1px solid white;
+    background: url("flower.png"); 
+    cursor: pointer;
+    background-size: 360px 360px; /* To ensure the pciture is 360px image so cells can form properly*/
+
+}   
+ /* IMPORTANT! This portion off css class selector shows how we use the class attribute to keep track of where each cell is located on the puzzle board*/
+.Tile1 {background-position: 0px 0px;} /* with the css class selector on line 5 and on the left, each cell take portion of the total image*/
+.Tile2 {background-position: -90px 0px;}
+.Tile3 {background-position: -180px 0px;}
+.Tile4 {background-position: -270px 0px;}
+.Tile5 {background-position: 0px -90px;}
+.Tile6 {background-position: -90px -90px;}
+.Tile7 {background-position: -180px -90px;}
+.Tile8 {background-position: -270px -90px;}
+.Tile9 {background-position: 0px -180px;}
+.Tile10 {background-position: -90px -180px;}
+.Tile11 {background-position: -180px -180px;}
+.Tile12 {background-position: -270px -180px;}
+.Tile13 {background-position: 0px -270px;}
+.Tile14 {background-position: -90px -270px;}
+.Tile15 {background-position: -180px -270px;}
+.Tile16 {background: white; cursor: default;}
+
+button{
+    cursor: pointer;
+    margin: 30px;
+    text-align: center;
+    border-radius: 4px;
+    background-color: lightgreen;
+    
+}
+
+

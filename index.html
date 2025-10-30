@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Puzzle Game</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+
+    <body>
+        <script>
+            Shuffle()
+        </script>
+        <h1>A 4x4 Puzzle Board Game!</h1>
+        <center> <!-- div tag is used for creating a group/section/block of html elements for css/js targeting-->
+                <!-- we will use it to responseive page design, to center -->
+                 <!-- 4x4 table = 16 slots, 15 of which are filled-->
+            <div id="table" style="display: table"> <!--style to display divider as a table without using the <table> element -->
+                <div id="Row1" style="display: table-row;"> <!-- first row--> <!-- Let the element behave like a <tr> element without using the <tr> element-->
+                    <!-- cells for that first row - 4 cells per 4 columns, cells will be images-->
+                    <div id="Cell11" class="Tile1" onclick="ClickTile(1,1)"></div> <!-- We used the cordinate to identify exact placement of cell -->
+                    <div id="Cell12" class="Tile2" onclick="ClickTile(1,2)"></div> <!-- We also use the class attribute to keep track of the position of each cell/slot/puzzle piece on the board per css rule-->
+                    <div id="Cell13" class="Tile3" onclick="ClickTile(1,3)"></div>
+                    <div id="Cell14" class="Tile4" onclick="ClickTile(1,4)"></div>
+                </div>
+
+                <div id="Row2" style="display:table-row;"> <!-- second row-->
+                    <!-- cells for that second row - +4 cells (now 8 cells) per 4 columns, cells will be images-->
+                    <div id="Cell21" class="Tile5" onclick="ClickTile(2,1)"></div> 
+                    <div id="Cell22" class="Tile6" onclick="ClickTile(2,2)"></div>
+                    <div id="Cell23" class="Tile7" onclick="ClickTile(2,3)"></div>
+                    <div id="Cell24" class="Tile8" onclick="ClickTile(2,4)"></div>
+                </div>
+
+                <div id="Row3" style="display:table-row;"> <!-- third row-->
+                    <!-- cells for that third row - +4 cells (now 12 cells) per 4 columns, cells will be images-->
+                    <div id="Cell31" class="Tile9" onclick="ClickTile(3,1)"></div>
+                    <div id="Cell32" class="Tile10" onclick="ClickTile(3,2)"></div>
+                    <div id="Cell33" class="Tile11" onclick="ClickTile(3,3)"></div>
+                    <div id="Cell34" class="Tile12" onclick="ClickTile(3,4)"></div>
+                </div>
+
+                
+                <div id="Row4" style="display:table-row;"> <!-- fourth row-->
+                     <!-- cells for that fourth row - +4 cells (now 16 cells) per 4 columns, cells will be images-->
+                    <div id="Cell41" class="Tile13" onclick="ClickTile(4,1)"></div>
+                    <div id="Cell42" class="Tile14" onclick="ClickTile(4,2)"></div>
+                    <div id="Cell43" class="Tile15" onclick="ClickTile(4,3)"></div>
+                    <div id="Cell44" class="Tile16" onclick="ClickTile(4,4)"></div>
+                </div>
+            </div>
+            <button onclick="Button('New Game')">New Game</button>
+            <button onclick="Button('Simple Game')">Simple Game</button>
+            <p id="NOM"></p>
+            <div id="Time"></div>
+        </center>
+         <script src = "Functionality.js"></script> 
+    </body>
+</html>
